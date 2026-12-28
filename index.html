@@ -1,0 +1,1000 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="description" content="Maven (Goodness John): Web3 community & growth strategist and KOL manager. Communities, KOL campaigns, ambassador programs and launch pushes." />
+<meta property="og:title" content="Maven · Web3 Community & Growth Strategist" />
+<meta property="og:description" content="I turn communities into momentum." />
+<meta property="og:image" content="https://goodness2007.github.io/maven_profile.jpg" />
+<meta name="twitter:card" content="summary" />
+<link rel="icon" href="maven_profile.jpg" />
+
+    <title>Maven Portfolio · Web3 Community & Growth Strategist</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600;700&family=Geist+Mono:wght@400;500&family=Archivo+Black&family=Instrument+Serif:ital@0;1&family=Manrope:wght@400;500;600;700;800&display=swap"
+    />
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="hero.css" />
+    <style>
+      /* Light editorial palette from the reference, forced in every theme. */
+      :root:root:root {
+        color-scheme: light;
+        --x-bg: #f5f2eb;
+        --x-ink: #191a17;
+        --x-cream: #f5f2eb;
+        --x-card: #ffffff;
+        --x-border: #e6e1d7;
+        --x-border-strong: rgb(93 85 77 / 0.42);
+        --x-muted: #5d554d;
+        --x-surface-2: #e6e1d7;
+        --x-olive: #7a8064;
+        --x-olive-light: #a8af8d;
+        --x-olive-deep: #545a43;
+        --x-bronze: #b58b5a;
+        --x-warm: #7a5c3f;
+        --x-accent: var(--x-olive-deep);
+        --x-accent-soft: rgb(122 128 100 / 0.14);
+        --x-display: "Manrope", "Geist", sans-serif;
+        --x-serif: "Instrument Serif", Georgia, "Times New Roman", serif;
+        --x-mono: "Geist Mono", ui-monospace, "SFMono-Regular", monospace;
+        --x-nav: "Archivo Black", "Manrope", "Geist", sans-serif;
+        --x-radius: 1.25rem;
+        --x-radius-2xl: 1.75rem;
+        --x-shadow-soft: 0 1px 2px rgb(84 90 67 / 0.08), 0 14px 34px -20px rgb(84 90 67 / 0.24);
+        --x-shadow-lift: 0 2px 4px rgb(84 90 67 / 0.08), 0 30px 54px -26px rgb(84 90 67 / 0.28);
+        --x-ease: cubic-bezier(0.22, 1, 0.36, 1);
+        --fill-primary-on: #f5f2eb;
+        --fill-primary: #191a17;
+        --text-primary: #191a17;
+        --text-secondary: #5d554d;
+        --fill-tertiary: #e6e1d7;
+        --stroke-primary: rgb(93 85 77 / 0.42);
+        --stroke-secondary: #e6e1d7;
+        --sans: "Manrope", "Geist", sans-serif;
+        --page-max: none;
+        --gutter: 0px;
+      }
+      body { font-family: var(--x-display); letter-spacing: 0; }
+      .x-site { margin: -12px 0 -40px; color: var(--x-ink); }
+      .x-site :where(ul, ol, dl, dd, figure, h3, h4) { margin: 0; padding: 0; list-style: none; }
+      .x-site :where(a) { text-decoration: none; }
+      .x-site :where(button) { font: inherit; color: inherit; background: none; border: 0; cursor: pointer; }
+
+      /* Dark band: reference .tone-dark */
+      .x-dark {
+        --x-bg: #22231f; --x-card: #22231f; --x-border: #34362e; --x-border-strong: rgb(245 242 235 / 0.38);
+        --x-muted: rgb(245 242 235 / 0.68); --x-accent: var(--x-olive-light); --x-accent-soft: rgb(168 175 141 / 0.22);
+        background-color: #22231f; color: var(--x-cream);
+      }
+
+      /* Layout */
+      .x-shell { width: 100%; max-width: 1440px; margin-inline: auto; padding-inline: 1.375rem; }
+      @media (min-width: 768px) { .x-shell { padding-inline: 2.5rem; } }
+      @media (min-width: 1024px) { .x-shell { padding-inline: 4.5rem; } }
+      @media (min-width: 1280px) { .x-shell { padding-inline: 5.5rem; } }
+      .x-sec { position: relative; padding-block: 4.75rem; border-top: 1px solid var(--x-border); scroll-margin-top: 6rem; }
+      @media (min-width: 768px) { .x-sec { padding-block: 6.25rem; } }
+      @media (min-width: 1024px) { .x-sec { padding-block: 8.25rem; } }
+
+      /* Textures */
+      .x-grain { position: relative; }
+      .x-grain::after {
+        content: ""; pointer-events: none; position: absolute; inset: 0; opacity: 0.05; mix-blend-mode: multiply;
+        background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+      }
+      .x-grain--soft::after { opacity: 0.1; }
+      .x-gridbg {
+        pointer-events: none; position: absolute; inset: 0;
+        background-image: linear-gradient(to right, var(--x-border) 1px, transparent 1px), linear-gradient(to bottom, var(--x-border) 1px, transparent 1px);
+        background-size: 88px 88px;
+        -webkit-mask-image: radial-gradient(120% 90% at 50% 0, #000 0%, transparent 76%); mask-image: radial-gradient(120% 90% at 50% 0, #000 0%, transparent 76%);
+      }
+      .x-paper { background-image: linear-gradient(to right, rgb(230 225 215 / 0.24) 1px, transparent 1px), linear-gradient(to bottom, rgb(230 225 215 / 0.24) 1px, transparent 1px); background-size: 40px 40px; }
+      .x-glow { background-image: radial-gradient(52% 46% at 82% 8%, rgb(168 175 141 / 0.12) 0%, transparent 70%), radial-gradient(44% 40% at 6% 32%, rgb(181 139 90 / 0.07) 0%, transparent 72%); }
+
+      /* Type */
+      .x-label { font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--x-muted); }
+      .x-label--accent { color: var(--x-accent); }
+      .x-num-row { display: flex; align-items: baseline; gap: 1rem; }
+      .x-display { font-family: var(--x-display); font-weight: 600; line-height: 1; letter-spacing: 0; text-wrap: balance; font-size: clamp(2.1rem, 5.4vw, 4.4rem); }
+      .x-display em, .x-it { font-family: var(--x-serif); font-style: italic; font-weight: 400; letter-spacing: 0; }
+      .x-serif { font-family: var(--x-serif); font-weight: 400; }
+      .x-accent { color: var(--x-accent); }
+      .x-body { margin-top: 2rem; }
+      .x-muted { color: var(--x-muted); }
+
+      /* Buttons */
+      .x-pill-btn {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 44px; padding: 13px 22px;
+        border-radius: 999px; font-family: var(--x-mono); font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.04em; white-space: nowrap;
+        transition: transform 0.4s var(--x-ease), background-color 0.3s;
+      }
+      .x-pill-btn--ink { background: var(--x-ink); color: var(--x-cream); box-shadow: 0 1px 3px rgb(0 0 0 / 0.1); }
+      .x-pill-btn--ink:hover { background: rgb(25 26 23 / 0.9); transform: translateY(-2px); }
+      .x-pill-btn--line { border: 1px solid rgb(25 26 23 / 0.2); color: var(--x-ink); }
+      .x-pill-btn--line:hover { background: rgb(25 26 23 / 0.05); transform: translateY(-2px); }
+      .x-btn-primary, .x-btn-secondary {
+        display: inline-flex; align-items: center; justify-content: center; gap: 0.55rem; min-height: 2.875rem; padding: 0.95rem 1.5rem;
+        border-radius: var(--x-radius); font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase;
+        transition: background-color 0.4s, color 0.4s, border-color 0.4s, transform 0.4s var(--x-ease), box-shadow 0.4s;
+      }
+      .x-btn-primary { background: var(--x-olive-deep); color: var(--x-cream); box-shadow: 0 12px 28px -16px rgb(84 90 67 / 0.48); height: fit-content; }
+      .x-btn-primary:hover { background: #454a37; transform: translateY(-2px); box-shadow: 0 18px 38px -16px rgb(84 90 67 / 0.56); }
+      .x-btn-secondary {
+        --x-bs-fg: var(--x-olive-deep); --x-bs-border: rgb(84 90 67 / 0.45); --x-bs-arrow: var(--x-olive-deep); --x-bs-hover: rgb(122 128 100 / 0.08);
+        border: 1px solid var(--x-bs-border); color: var(--x-bs-fg); background: transparent;
+      }
+      .x-btn-secondary:hover { background: var(--x-bs-hover); border-color: var(--x-bs-fg); transform: translateY(-2px); }
+      .x-arrow { display: inline-block; transition: transform 0.35s var(--x-ease); }
+      .x-btn-secondary .x-arrow { color: var(--x-bs-arrow); }
+      a:hover > .x-arrow, button:hover > .x-arrow { transform: translate(2px, -2px); }
+      .x-uline { position: relative; }
+      .x-uline::after { content: ""; position: absolute; left: 0; bottom: -2px; width: 100%; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: 100%; transition: transform 0.35s var(--x-ease); }
+      .x-uline:hover::after { transform: scaleX(1); transform-origin: 0; }
+
+      /* Cards */
+      .x-card { background: var(--x-card); border: 1px solid var(--x-border); border-radius: var(--x-radius-2xl); box-shadow: var(--x-shadow-soft); transition: box-shadow 0.5s var(--x-ease), transform 0.5s var(--x-ease), border-color 0.4s; }
+      .x-lift:hover { box-shadow: var(--x-shadow-lift); border-color: var(--x-border-strong); transform: translateY(-4px); }
+      .x-glass { background: rgb(255 255 255 / 0.68); border: 1px solid rgb(255 255 255 / 0.85); box-shadow: var(--x-shadow-soft); -webkit-backdrop-filter: blur(20px); backdrop-filter: blur(20px); }
+      .x-dotlist { display: grid; gap: 0.6rem; }
+      .x-dotlist li { display: flex; gap: 0.65rem; font-size: 0.95rem; line-height: 1.6; }
+      .x-dotlist li::before { content: ""; flex: none; width: 4px; height: 4px; margin-top: 0.65rem; border-radius: 50%; background: var(--x-accent); }
+
+      /* Header */
+      .x-head { position: fixed; inset: 0 0 auto; z-index: 50; border-bottom: 1px solid transparent; transition: background-color 0.4s, border-color 0.4s, box-shadow 0.4s; }
+      .x-head.is-scrolled { background: rgb(245 242 235 / 0.86); border-bottom-color: var(--x-border); box-shadow: var(--x-shadow-soft); -webkit-backdrop-filter: blur(16px); backdrop-filter: blur(16px); }
+      .x-head__in { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1rem; padding-block: 0.875rem; }
+      @media (min-width: 1024px) { .x-head__in { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); } }
+      .x-brand { display: flex; align-items: center; gap: 0.625rem; min-height: 44px; font-family: var(--x-nav); font-size: 0.8rem; letter-spacing: 0.3em; text-transform: uppercase; }
+      .x-brand::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--x-olive); flex: none; }
+      .x-navpill { display: none; align-items: center; padding: 6px; border-radius: 999px; }
+      .x-navpill a { display: flex; align-items: center; min-height: 44px; padding: 0 0.875rem; border-radius: 999px; font-family: var(--x-nav); font-size: 0.75rem; text-transform: uppercase; color: var(--x-muted); transition: color 0.2s, background-color 0.2s; }
+      .x-navpill a:hover, .x-navpill a[aria-current="true"] { background-color: #ebe8e0; color: var(--x-ink); }
+      .x-head__cta { display: none; justify-content: flex-end; }
+      .x-head__cta a { display: inline-flex; align-items: center; gap: 0.5rem; height: 44px; padding: 0 18px; border-radius: 999px; background: var(--x-ink); color: var(--x-cream); font-family: var(--x-nav); font-size: 0.75rem; letter-spacing: 0.14em; box-shadow: var(--x-shadow-soft); transition: transform 0.3s, background-color 0.3s; }
+      .x-head__cta a:hover { transform: translateY(-2px); background: rgb(25 26 23 / 0.9); }
+      .x-menu-btn { min-height: 44px; padding: 0 1rem; border-radius: 999px; border: 1px solid var(--x-border-strong) !important; font-family: var(--x-nav) !important; font-size: 0.75rem !important; text-transform: uppercase; }
+      @media (min-width: 1024px) { .x-navpill, .x-head__cta { display: flex; } .x-menu-btn { display: none; } }
+      .x-menu { position: fixed; inset: 0; z-index: 40; display: flex; flex-direction: column; justify-content: space-between; padding: 6rem 1.5rem 2.5rem; background: rgb(245 242 235 / 0.98); -webkit-backdrop-filter: blur(24px); backdrop-filter: blur(24px); opacity: 0; pointer-events: none; transition: opacity 0.3s; }
+      .x-menu.is-open { opacity: 1; pointer-events: auto; }
+      .x-menu li { border-bottom: 1px solid var(--x-border); }
+      .x-menu li a { display: flex; align-items: center; min-height: 3.5rem; padding-block: 0.6rem; font-family: var(--x-nav); font-size: 2rem; line-height: 1; }
+      .x-menu li a span { align-self: flex-start; margin-right: 0.75rem; font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.2em; color: var(--x-olive-deep); }
+      .x-menu .x-pill-btn { width: 100%; font-family: var(--x-nav); letter-spacing: 0.14em; }
+      @media (min-width: 1024px) { .x-menu { display: none; } }
+
+      /* Hero */
+      .x-hero { position: relative; display: flex; flex-direction: column; overflow: visible; }
+      @media (min-width: 1024px) { .x-hero { height: calc(100svh - 28px); min-height: 800px; max-height: 980px; } }
+      .x-hero .x-gridbg { opacity: 0.3; }
+      .x-hero__copy { position: relative; z-index: 8; width: 100%; max-width: 1100px; margin-inline: auto; padding: 7rem 1.25rem 0; text-align: center; }
+      @media (min-width: 640px) { .x-hero__copy { padding-top: 8rem; } }
+      @media (min-width: 1024px) { .x-hero__copy { padding-top: 112px; } }
+      .x-hero__eyebrow { font-family: var(--x-mono); font-size: 0.75rem; line-height: 1.625; text-transform: uppercase; color: var(--x-muted); }
+      .x-hero h1 { margin-top: 1.25rem; font-family: var(--x-serif); font-weight: 400; font-size: 3.5rem; line-height: 0.95; color: var(--x-ink); }
+      .x-hero h1 em { display: block; font-style: italic; }
+      @media (min-width: 640px) { .x-hero h1 { font-size: 4.75rem; } }
+      @media (min-width: 1024px) { .x-hero h1 { font-size: 5.55rem; } }
+      .x-hero__sub { max-width: 28rem; margin: 1rem auto 0; font-size: 1rem; line-height: 1.6; color: var(--x-muted); }
+      @media (min-width: 640px) { .x-hero__sub { font-size: 1.05rem; } }
+      .x-hero__btns { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.75rem; margin-top: 1.5rem; }
+      .x-stage { position: relative; z-index: 6; width: 100%; max-width: 1440px; height: 430px; margin: 1.25rem auto 0; flex-shrink: 0; }
+      @media (min-width: 640px) { .x-stage { height: 470px; } }
+      @media (min-width: 1024px) { .x-stage { margin-top: auto; height: 450px; } }
+      .x-chip { position: absolute; z-index: 4; width: 150px; padding: 12px; border-radius: 18px; background: rgb(255 255 255 / 0.9); }
+      .x-chip b { display: block; font-family: var(--x-serif); font-weight: 400; font-size: 1.6rem; line-height: 1; }
+      .x-chip span { display: block; margin-top: 0.375rem; font-size: 0.75rem; line-height: 1.45; color: var(--x-muted); }
+      .x-chip--l { top: 1.25rem; left: 0.75rem; }
+      .x-chip--r { top: 8rem; right: 0.75rem; }
+      @media (min-width: 640px) {
+        .x-chip { width: 210px; padding: 18px; border-radius: 22px; }
+        .x-chip b { font-size: 2rem; }
+        .x-chip span { font-size: 0.78rem; }
+        .x-chip--l { left: calc(50% - 300px); top: 2.5rem; }
+        .x-chip--r { right: calc(50% - 300px); top: 8.5rem; }
+      }
+      .x-seal { position: absolute; top: -8rem; right: 3rem; z-index: 5; width: 108px; height: 108px; display: none; color: var(--x-olive-deep); }
+      .x-seal svg { width: 100%; height: 100%; animation: x-turn 22s linear infinite; }
+      @media (min-width: 1024px) { .x-seal { display: block; } }
+      .x-portrait { position: absolute; bottom: -12px; left: 50%; z-index: 2; transform: translateX(-50%); margin: 0; cursor: pointer; outline: none; }
+      .x-portrait img { height: 400px; width: auto; max-width: none; filter: drop-shadow(0 24px 32px rgb(25 26 23 / 0.18)); transition: transform 0.6s var(--x-ease); transform-origin: 50% 100%; }
+      .x-portrait:hover img, .x-portrait:focus-visible img { transform: translateY(-6px) rotate(-1.2deg); }
+      @media (min-width: 640px) { .x-portrait img { height: 450px; } }
+      @media (min-width: 1024px) { .x-portrait img { height: 462px; } }
+      .x-hero__facts { position: absolute; bottom: 8px; left: 2.25rem; z-index: 7; display: none; font-family: var(--x-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--x-muted); }
+      .x-hero__facts span { display: block; }
+      .x-hero__facts strong { font-weight: 500; color: var(--x-ink); }
+      @media (min-width: 1024px) { .x-hero__facts { display: block; } }
+      .x-where { position: absolute; bottom: 18px; left: 50%; z-index: 7; transform: translateX(-50%); display: flex; align-items: center; gap: 0.5rem; padding: 4px 10px; border-radius: 999px; background: rgb(245 242 235 / 0.85); font-family: var(--x-mono); font-size: 0.75rem; text-transform: uppercase; color: var(--x-muted); white-space: nowrap; }
+      .x-where span { color: var(--x-olive-deep); }
+      @media (min-width: 1024px) { .x-where { left: auto; right: 2.25rem; transform: none; } }
+
+      /* Reveal on scroll */
+      .x-anim .x-rv { opacity: 0; transform: translate3d(0, 20px, 0); transition: opacity 0.75s var(--x-ease), transform 0.85s var(--x-ease); }
+      .x-anim .x-rv.is-in { opacity: 1; transform: none; }
+      @keyframes x-turn { to { transform: rotate(360deg); } }
+      @keyframes x-float { 0%, 100% { transform: translate(0); } 50% { transform: translateY(-6px); } }
+      @keyframes x-shimmer { 0% { background-position: 0 0, 0%; } 100% { background-position: 0 0, 100%; } }
+      @media (prefers-reduced-motion: reduce) {
+        .x-seal svg, .x-float, .x-max { animation: none !important; }
+        .x-anim .x-rv { opacity: 1; transform: none; transition: none; }
+      }
+      /* About */
+      .x-about { display: grid; gap: 3.5rem; }
+      @media (min-width: 1024px) { .x-about { grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr); gap: 6rem; } }
+      .x-about h2 { font-size: clamp(2.1rem, 5.6vw, 4.6rem); }
+      .x-prose { max-width: 42rem; margin-top: 2.5rem; display: grid; gap: 1.5rem; font-size: 1.02rem; line-height: 1.8; color: var(--x-muted); }
+      @media (min-width: 640px) { .x-prose { font-size: 1.125rem; } }
+      .x-flow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem 0.75rem; font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--x-ink); }
+      .x-flow li { display: flex; align-items: center; gap: 0.75rem; }
+      .x-flow li + li::before { content: "→"; color: var(--x-accent); }
+      .x-side { display: grid; gap: 2rem; align-content: start; }
+      .x-photo { position: relative; }
+      .x-photo__stripe { pointer-events: none; position: absolute; inset: -1rem; border-radius: 2rem; opacity: 0.4; background-image: repeating-linear-gradient(100deg, rgb(93 85 77 / 0.26) 0 1px, transparent 1px 11px); }
+      .x-photo__back { pointer-events: none; position: absolute; right: -0.75rem; bottom: -0.75rem; width: 100%; height: 100%; border-radius: var(--x-radius-2xl); background: rgb(122 128 100 / 0.85); }
+      .x-photo figure { position: relative; overflow: hidden; padding: 0.625rem; border-radius: var(--x-radius-2xl); border: 1px solid rgb(181 139 90 / 0.5); box-shadow: var(--x-shadow-lift); background-color: var(--x-surface-2); background-image: radial-gradient(ellipse at 50% 34%, rgb(181 139 90 / 0.24) 0%, transparent 56%), radial-gradient(ellipse at 50% 100%, rgb(84 90 67 / 0.3) 0%, transparent 72%); }
+      .x-photo img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 1.35rem; }
+      .x-photo figure::after { content: ""; pointer-events: none; position: absolute; inset: 0.625rem; border-radius: 1.35rem; box-shadow: inset 0 0 0 1px rgb(245 242 235 / 0.4); }
+      .x-photo figcaption { position: absolute; left: 1.25rem; bottom: 1.25rem; padding: 0.375rem 0.875rem; border-radius: 999px; border: 1px solid rgb(245 242 235 / 0.4); background: rgb(25 26 23 / 0.7); color: var(--x-cream); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px); font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; }
+      .x-float { position: absolute; padding: 0.375rem 0.75rem; border-radius: 999px; font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; box-shadow: var(--x-shadow-soft); animation: x-float 5.5s ease-in-out infinite; }
+      .x-float--a { left: -0.75rem; top: 2rem; border: 1px solid rgb(122 128 100 / 0.4); background: rgb(245 242 235 / 0.95); color: var(--x-olive-deep); }
+      .x-float--b { right: -0.5rem; bottom: 6rem; border: 1px solid rgb(122 128 100 / 0.35); background: rgb(245 242 235 / 0.95); color: var(--x-olive-deep); animation-delay: -2.5s; }
+      @media (min-width: 640px) { .x-float--a { left: -1.25rem; } .x-float--b { right: -1rem; } }
+      .x-facts { overflow: hidden; }
+      .x-facts > div { display: grid; grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 1.5rem; padding: 1rem 1.25rem; }
+      .x-facts > div + div { border-top: 1px solid var(--x-border); }
+      .x-facts dt { padding-top: 0.25rem; }
+      .x-facts dd { text-align: right; font-size: 0.95rem; }
+
+      /* Metrics */
+      .x-metrics h2 { max-width: 48rem; font-size: clamp(1.9rem, 4.4vw, 3.4rem); }
+      .x-mgrid { display: grid; gap: 1.25rem; margin-top: 1.25rem; }
+      @media (min-width: 640px) { .x-mgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      .x-metric {
+        position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; gap: 2.5rem; height: 100%; padding: 1.75rem;
+        border-radius: var(--x-radius-2xl); border: 1px solid rgb(74 64 56 / 0.5); color: #191a17;
+        background-color: #ccbeb1; background-image: linear-gradient(158deg, rgb(255 255 255 / 0.5) 0%, transparent 40%), linear-gradient(transparent 70%, rgb(72 62 54 / 0.18) 100%);
+        box-shadow: inset 0 1px rgb(255 255 255 / 0.55), inset 0 -1px rgb(255 255 255 / 0.2), inset 0 10px 18px -12px rgb(255 255 255 / 0.45), 0 2px #b0a193, 0 14px 26px -14px rgb(20 20 17 / 0.6), 0 34px 54px -28px rgb(20 20 17 / 0.55);
+        transition: transform 0.45s var(--x-ease), box-shadow 0.45s var(--x-ease);
+      }
+      .x-metric:hover { transform: translateY(-6px); box-shadow: inset 0 1px rgb(255 255 255 / 0.6), inset 0 -1px rgb(255 255 255 / 0.22), inset 0 12px 20px -12px rgb(255 255 255 / 0.5), 0 3px #b0a193, 0 22px 34px -16px rgb(20 20 17 / 0.62), 0 44px 66px -28px rgb(20 20 17 / 0.55); }
+      @media (min-width: 640px) { .x-metric { padding: 2rem; } }
+      .x-metric .x-label { color: #4a4038; }
+      .x-metric__fig { font-family: var(--x-display); font-weight: 600; line-height: 1; font-size: clamp(2.4rem, 6vw, 4.2rem); color: var(--x-olive-deep); white-space: nowrap; }
+      .x-metric__txt { margin-top: 0.75rem; font-size: 0.875rem; line-height: 1.6; color: #4a4038; }
+      @media (min-width: 640px) { .x-metric__txt { font-size: 1rem; } }
+      .x-metric__src { margin-top: 0.375rem; font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: #4a4038; }
+      .x-note { max-width: 48rem; margin-top: 2.25rem; padding: 1.25rem; border-radius: 1rem; border: 1px solid var(--x-border); background: var(--x-card); font-size: 0.82rem; line-height: 1.625; color: var(--x-muted); }
+
+      /* Skills */
+      .x-skills { display: grid; gap: 1.25rem; margin-top: 3.5rem; }
+      @media (min-width: 768px) { .x-skills { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      .x-skill { display: flex; flex-direction: column; gap: 1rem; height: 100%; padding: 1.75rem; }
+      @media (min-width: 640px) { .x-skill { padding: 2rem; } }
+      .x-skill .x-label { transition: color 0.3s; }
+      .x-skill:hover .x-label { color: var(--x-accent); }
+      .x-skill h3 { font-size: 1.25rem; font-weight: 500; letter-spacing: -0.025em; }
+      @media (min-width: 768px) { .x-skill h3 { font-size: 1.4rem; } }
+      .x-skill p { font-size: 0.95rem; line-height: 1.75; color: var(--x-muted); }
+
+      /* Work: folder rail */
+      .x-workhead { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 1.5rem; }
+      .x-workhead h2 { max-width: 36rem; }
+      .x-workhead p { max-width: 20rem; text-align: right; font-family: var(--x-mono); font-size: 0.75rem; line-height: 1.625; letter-spacing: 0.14em; text-transform: uppercase; color: var(--x-muted); }
+      .x-workhead p span { display: block; margin-top: 0.25rem; font-family: var(--x-display); font-size: 0.85rem; letter-spacing: 0; text-transform: none; }
+      .x-rail { margin: 2rem -1.375rem 0; padding: 0 1.375rem 0.5rem; overflow-x: auto; scrollbar-width: thin; }
+      @media (min-width: 640px) { .x-rail { margin-inline: 0; padding-inline: 0; } }
+      .x-rail__in { position: relative; min-width: max-content; padding-top: 3rem; }
+      .x-folders { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 1rem; padding-inline: 0.25rem; }
+      .x-folder { --x-f: #62684e; position: relative; flex: none; display: flex; flex-direction: column; align-items: flex-start; width: 150px; border-radius: 10px; text-align: left; transition: transform 0.3s ease-out; }
+      @media (min-width: 640px) { .x-folder { width: 160px; } }
+      .x-folder:hover { transform: translateY(-8px); }
+      .x-folder[aria-selected="true"] { --x-f: var(--x-ink); transform: translateY(-38px); }
+      .x-folder__tab { margin-left: 0.875rem; padding: 0.25rem 0.75rem; border-radius: 6px 6px 0 0; background: var(--x-f); color: var(--x-cream); font-family: var(--x-nav); font-size: 0.75rem; letter-spacing: 0.12em; transition: background-color 0.3s; }
+      .x-folder__body { display: flex; flex-direction: column; align-items: flex-start; justify-content: space-between; width: 100%; height: 148px; padding: 0.75rem; border-radius: 8px; border-top-left-radius: 0; background: var(--x-f); color: var(--x-cream); font-size: 0.9rem; font-weight: 600; line-height: 1.25; box-shadow: var(--x-shadow-soft); transition: background-color 0.3s, box-shadow 0.3s; }
+      .x-folder[aria-selected="true"] .x-folder__body { box-shadow: var(--x-shadow-lift); }
+      .x-folder__body small { display: block; margin-top: 0.2rem; font-size: 0.75rem; font-weight: 400; opacity: 0.85; }
+      .x-folder--deep { --x-f: var(--x-olive-deep); }
+      .x-folder--warm { --x-f: var(--x-warm); }
+      .x-logo { flex: none; display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; overflow: hidden; border: 1px solid var(--x-border); background: var(--x-cream); color: var(--x-olive-deep); font-family: var(--x-nav); font-size: 0.75rem; letter-spacing: 0.06em; }
+      .x-logo img { width: 100%; height: 100%; object-fit: cover; }
+      .x-logos { display: flex; }
+      .x-logos .x-logo + .x-logo { margin-left: -14px; }
+      .x-rail__bar { height: 1rem; margin-top: -0.5rem; border-radius: 3px; background: var(--x-olive-deep); }
+      .x-case { position: relative; margin-top: 2rem; padding: 1.25rem; border-radius: 22px; border: 1px solid var(--x-border); background: var(--x-card); box-shadow: var(--x-shadow-lift); scroll-margin-top: 6rem; }
+      @media (min-width: 640px) { .x-case { padding: 2rem; } }
+      .x-case[hidden] { display: none; }
+      .x-case__top { display: flex; align-items: center; gap: 1rem; margin-top: 0.5rem; }
+      .x-case__top .x-logo { width: 56px; height: 56px; font-size: 0.9rem; }
+      .x-case h3 { font-family: var(--x-display); font-weight: 600; line-height: 1; font-size: clamp(1.8rem, 3.6vw, 2.4rem); }
+      .x-case__desc { max-width: 42rem; margin-top: 0.75rem; font-size: 1.05rem; line-height: 1.6; color: var(--x-muted); }
+      .x-case__grid { display: grid; gap: 1rem; margin-top: 1.5rem; }
+      @media (min-width: 768px) { .x-case__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      .x-box { min-width: 0; padding: 1.25rem; border-radius: 18px; border: 1px solid var(--x-border); background: var(--x-card); box-shadow: var(--x-shadow-soft); }
+      @media (min-width: 640px) { .x-box { padding: 1.5rem; } }
+      .x-role { margin-top: 0.5rem; font-size: 1.2rem; }
+      .x-role small { display: block; margin-top: 0.25rem; font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--x-muted); }
+      .x-box .x-dotlist { margin-top: 0.75rem; }
+      .x-res { display: grid; gap: 1rem; margin-top: 0.75rem; }
+      .x-res dt { font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--x-muted); }
+      .x-res dd { margin-top: 0.25rem; font-family: var(--x-serif); font-size: 1.45rem; line-height: 1.3; }
+
+      /* Services: tickets */
+      .x-services h2 { font-family: var(--x-serif); font-weight: 400; line-height: 1; font-size: clamp(2.1rem, 5.4vw, 4.4rem); }
+      .x-tickets { display: grid; gap: 1.25rem; margin-top: 3rem; }
+      @media (min-width: 640px) { .x-tickets { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (min-width: 1280px) { .x-tickets { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+      .x-ticket {
+        --x-t: var(--x-olive); position: relative; display: flex; flex-direction: column; height: 100%; border-radius: 10px;
+        border: 1px solid color-mix(in oklab, var(--x-t) 36%, transparent); background: color-mix(in oklab, #fffcf7 94%, var(--x-t));
+        box-shadow: 0 1px 2px color-mix(in oklab, var(--x-t) 10%, transparent), 0 14px 30px -22px rgb(25 26 23 / 0.42);
+        transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+      }
+      @media (min-width: 1024px) { .x-ticket { transform: rotate(var(--x-angle, 0deg)); } }
+      .x-ticket:hover { transform: rotate(0deg) translateY(-4px); }
+      .x-ticket--bronze { --x-t: var(--x-bronze); }
+      .x-ticket--deep { --x-t: var(--x-olive-deep); }
+      .x-ticket--warm { --x-t: var(--x-warm); }
+      .x-ticket__top { pointer-events: none; position: absolute; top: 0; left: 10px; right: 10px; height: 3px; border-radius: 0 0 3px 3px; background: var(--x-t); }
+      .x-ticket__main { flex: 1; display: flex; flex-direction: column; gap: 1.25rem; padding: 1.5rem 1.5rem 1.25rem; }
+      @media (min-width: 640px) { .x-ticket__main { padding: 1.75rem 1.75rem 1.25rem; } }
+      .x-ticket .x-label { color: color-mix(in oklab, var(--x-t) 55%, var(--x-ink)); }
+      .x-ticket h3 { font-size: 1.25rem; font-weight: 600; letter-spacing: -0.02em; }
+      .x-rate { font-family: var(--x-serif); font-size: 1.75rem; line-height: 1; }
+      .x-ticket p.x-desc { font-size: 0.95rem; line-height: 1.65; color: var(--x-muted); }
+      .x-ticket__stub { position: relative; margin-top: auto; padding: 1.25rem 1.5rem 1.5rem; border-top: 1px dashed color-mix(in oklab, var(--x-t) 38%, transparent); }
+      @media (min-width: 640px) { .x-ticket__stub { padding-inline: 1.75rem; padding-bottom: 1.75rem; } }
+      .x-ticket__stub::before, .x-ticket__stub::after { content: ""; position: absolute; top: -10px; z-index: 2; width: 20px; height: 20px; border-radius: 50%; background: var(--x-bg); }
+      .x-ticket__stub::before { left: -10px; }
+      .x-ticket__stub::after { right: -10px; }
+      .x-ticket .x-btn-secondary { width: 100%; --x-bs-border: color-mix(in oklab, var(--x-t) 42%, transparent); --x-bs-fg: color-mix(in oklab, var(--x-t) 55%, var(--x-ink)); --x-bs-arrow: color-mix(in oklab, var(--x-t) 55%, var(--x-ink)); --x-bs-hover: color-mix(in oklab, var(--x-t) 8%, transparent); }
+      .x-packs { display: grid; gap: 1.25rem; margin-top: 1.75rem; }
+      @media (min-width: 1024px) { .x-packs { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      .x-pack { display: flex; flex-direction: column; height: 100%; padding: 1.75rem; }
+      @media (min-width: 640px) { .x-pack { padding: 2.25rem; } }
+      .x-pack--mini { border-color: color-mix(in oklab, var(--x-olive) 22%, var(--x-border)); background: color-mix(in oklab, var(--x-card) 96%, var(--x-olive)); }
+      .x-pack__row { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 0.75rem; }
+      .x-badge { padding: 0.25rem 0.75rem; border-radius: 999px; background-color: #e4e2d8; color: var(--x-olive-deep); font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; }
+      .x-pack h3 { margin-top: 1.25rem; font-size: 1.5rem; font-weight: 600; letter-spacing: -0.02em; }
+      .x-pack .x-rate { margin-top: 0.75rem; font-size: clamp(2.2rem, 4vw, 3rem); }
+      .x-pack .x-dotlist { margin: 1.5rem 0 2rem; }
+      .x-pack .x-dotlist li { font-size: 0.98rem; color: var(--x-muted); }
+      .x-pack .x-btn-secondary { margin-top: auto; }
+      .x-max {
+        border-radius: var(--x-radius-2xl); border: 2px solid transparent; color: var(--x-cream);
+        background: linear-gradient(var(--x-ink), var(--x-ink)) padding-box, linear-gradient(135deg, #d7b27a 0%, #f5f2eb 18%, #a8af8d 36%, #b58b5a 52%, #f5f2eb 68%, #d7b27a 84%, #a8af8d 100%) border-box;
+        background-size: 100% 100%, 300% 300%; background-position: 0 0, 50%;
+        box-shadow: 0 0 0 1px rgb(215 178 122 / 0.12), 0 14px 34px -12px rgb(181 139 90 / 0.34), 0 28px 58px -26px rgb(25 26 23 / 0.58);
+        background-color: #191a17;
+        animation: x-shimmer 9s ease-in-out infinite alternate;
+      }
+      .x-max .x-label { color: #b8b6b0; }
+      .x-max .x-badge { background-color: #33342f; color: var(--x-cream); }
+      .x-max .x-dotlist li { color: rgb(245 242 235 / 0.85); }
+      .x-max .x-dotlist li::before { background: var(--x-cream); }
+      .x-max .x-btn-secondary { --x-bs-border: rgb(245 242 235 / 0.3); --x-bs-fg: var(--x-cream); --x-bs-arrow: var(--x-olive-light); --x-bs-hover: rgb(245 242 235 / 0.1); }
+
+      /* Framework */
+      .x-sub { max-width: 42rem; margin-top: 1.25rem; font-size: 1rem; line-height: 1.625; color: var(--x-muted); }
+      .x-frame { margin-top: 3rem; padding: 1.5rem; border-radius: 1rem; border: 1px solid var(--x-border); background: var(--x-card); }
+      @media (min-width: 640px) { .x-frame { padding: 2.25rem; } }
+      @media (min-width: 1024px) { .x-frame { padding: 2.75rem; } }
+      .x-frame ol { display: grid; gap: 2.25rem; }
+      @media (min-width: 640px) { .x-frame ol { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+      @media (min-width: 1024px) { .x-frame ol { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.75rem; } }
+      .x-frame__n { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.75rem; }
+      .x-frame__n span:first-child { display: grid; place-items: center; flex: none; width: 2.25rem; height: 2.25rem; border-radius: 50%; background-color: #3a3d33; color: var(--x-olive-light); font-family: var(--x-mono); font-size: 0.75rem; }
+      .x-frame__n span + span { display: none; flex: 1; height: 1px; background: var(--x-border); }
+      @media (min-width: 1024px) { .x-frame__n span + span { display: block; } }
+      .x-frame h3 { font-family: var(--x-display); font-weight: 600; line-height: 1; text-transform: uppercase; font-size: clamp(1.6rem, 2.7vw, 2.1rem); }
+      .x-frame p { margin-top: 0.75rem; font-size: 0.95rem; line-height: 1.7; color: var(--x-muted); }
+
+      /* Aim */
+      .x-aim { display: grid; gap: 3.5rem; }
+      @media (min-width: 1024px) { .x-aim { grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); gap: 6rem; } }
+      .x-aim h2 { font-size: clamp(2.2rem, 5.8vw, 4.8rem); }
+      .x-aim h2 > span { display: block; color: var(--x-accent); }
+      .x-goal { display: grid; gap: 1.25rem; padding: 2rem; }
+      @media (min-width: 640px) { .x-goal { padding: 2.5rem; } }
+      .x-goal li { padding-block: 1rem; font-size: 1.125rem; line-height: 1.375; letter-spacing: -0.02em; color: var(--x-muted); }
+      .x-goal li + li { border-top: 1px solid var(--x-border); }
+      @media (min-width: 640px) { .x-goal li { font-size: 1.25rem; } }
+      .x-goal__end { padding-top: 0.5rem; font-size: 1.25rem; line-height: 1.375; font-weight: 500; letter-spacing: -0.03em; }
+      @media (min-width: 640px) { .x-goal__end { font-size: 1.5rem; } }
+
+      /* Journey */
+      .x-journey h2 { font-size: clamp(1.9rem, 4.4vw, 3.4rem); }
+      .x-tl { margin-top: 3rem !important; padding-left: 1.5rem !important; border-left: 1px solid var(--x-border); }
+      @media (min-width: 640px) { .x-tl { padding-left: 2rem !important; } }
+      .x-tl li { position: relative; padding-bottom: 2rem; }
+      .x-tl li:last-child { padding-bottom: 0; }
+      .x-tl li::before { content: ""; position: absolute; left: -1.9rem; top: 0.5rem; width: 10px; height: 10px; border-radius: 50%; background: var(--x-border-strong); }
+      @media (min-width: 640px) { .x-tl li::before { left: -2.4rem; } }
+      .x-tl li.is-now::before { background: var(--x-olive); box-shadow: 0 0 0 4px var(--x-accent-soft); }
+      .x-tl__when { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+      .x-tl__when .x-badge { padding-block: 0.15rem; }
+      .x-tl p.x-tl__what { margin-top: 0.375rem; font-size: 1rem; line-height: 1.7; color: var(--x-muted); }
+      @media (min-width: 640px) { .x-tl p.x-tl__what { font-size: 1.05rem; } }
+
+      /* Currently */
+      .x-now { display: grid; gap: 2.5rem; }
+      @media (min-width: 768px) { .x-now { grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 6rem; } }
+      .x-now h2 { font-size: 1.5rem; font-weight: 500; letter-spacing: -0.03em; line-height: 1.2; }
+      .x-now h2 em { font-family: var(--x-serif); font-style: italic; font-weight: 400; letter-spacing: 0; font-size: 1.1em; }
+      @media (min-width: 640px) { .x-now h2 { font-size: 1.875rem; } }
+      .x-now dl { border-top: 1px solid var(--x-border); }
+      .x-now dl > div { display: grid; gap: 0.5rem; padding-block: 1.25rem; border-bottom: 1px solid var(--x-border); }
+      @media (min-width: 640px) { .x-now dl > div { grid-template-columns: 8rem minmax(0, 1fr); gap: 2rem; } }
+      .x-now dt { padding-top: 0.25rem; }
+      .x-now dd { font-size: 1rem; color: var(--x-muted); }
+      @media (min-width: 640px) { .x-now dd { font-size: 1.125rem; } }
+      .x-now dd a { color: var(--x-ink); display: inline-flex; align-items: center; justify-content: center; min-height: 44px; min-width: 44px; }
+
+      /* Contact */
+      .x-contact { position: relative; overflow: hidden; display: flex; flex-direction: column; justify-content: space-between; min-height: 92svh; padding: 7rem 1.25rem 2.5rem; border-top: 1px solid var(--x-border); background: rgb(255 255 255 / 0.45); scroll-margin-top: 7rem; }
+      @media (min-width: 640px) { .x-contact { padding-inline: 2rem; } }
+      @media (min-width: 1024px) { .x-contact { padding-inline: 3rem; } }
+      .x-contact .x-gridbg { opacity: 0.5; }
+      .x-contact__glow { pointer-events: none; position: absolute; inset: 0; }
+      .x-contact__in { position: relative; width: 100%; max-width: 1240px; margin-inline: auto; }
+      .x-contact h2 { margin-top: 2rem; font-size: clamp(2.6rem, 7vw, 6.4rem); }
+      .x-contact__row { display: grid; gap: 3rem; margin-top: 3.5rem; padding-top: 3rem; border-top: 1px solid var(--x-border); }
+      @media (min-width: 768px) { .x-contact__row { grid-template-columns: minmax(0, auto) minmax(0, 1fr); gap: 5rem; align-items: start; } }
+      .x-links { overflow: hidden; }
+      .x-links > div { display: flex; flex-direction: column; gap: 0.5rem; padding: 1.25rem 1.5rem; }
+      .x-links > div + div { border-top: 1px solid var(--x-border); }
+      @media (min-width: 640px) { .x-links > div { flex-direction: row; align-items: center; justify-content: space-between; gap: 1.5rem; } }
+      .x-links dd { display: flex; align-items: center; gap: 0.75rem; }
+      @media (min-width: 640px) { .x-links dd { justify-content: flex-end; } }
+      .x-links dd a { display: inline-flex; align-items: center; min-height: 44px; font-size: 1rem; word-break: break-all; transition: color 0.3s; }
+      .x-links dd a:hover { color: var(--x-olive); }
+      @media (min-width: 640px) { .x-links dd a { font-size: 1.125rem; } }
+      .x-copy { flex: none; min-height: 44px; min-width: 64px; padding: 0 0.75rem !important; border-radius: 0.5rem; border: 1px solid var(--x-border) !important; font-family: var(--x-mono) !important; font-size: 0.75rem !important; letter-spacing: 0.12em; text-transform: uppercase; color: var(--x-muted) !important; transition: color 0.3s, border-color 0.3s; }
+      .x-copy:hover, .x-copy[data-done] { border-color: var(--x-olive) !important; color: var(--x-olive-deep) !important; }
+      .x-big { display: block; margin-top: 6rem; width: 100%; height: auto; -webkit-user-select: none; user-select: none; }
+
+      /* Footer */
+      .x-foot { padding: 2.25rem 1.25rem; border-top: 1px solid var(--x-border); }
+      @media (min-width: 640px) { .x-foot { padding-inline: 2rem; } }
+      @media (min-width: 1024px) { .x-foot { padding-inline: 3rem; } }
+      .x-foot__in { display: flex; flex-direction: column; gap: 1.5rem; max-width: 1240px; margin-inline: auto; }
+      @media (min-width: 768px) { .x-foot__in { flex-direction: row; align-items: center; justify-content: space-between; } }
+      .x-foot p, .x-foot a { font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; }
+      .x-foot p { color: var(--x-muted); }
+      .x-foot nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.5rem; }
+      .x-foot nav a { display: inline-flex; align-items: center; min-height: 44px; }
+      .x-quote { max-width: 34rem; margin-top: 1.5rem; }
+      .x-quote__label { color: var(--x-olive-deep); }
+      .x-quote blockquote { margin: 0.75rem 0 0; font-family: var(--x-serif); font-size: 1.4rem; line-height: 1.35; }
+      .x-quote__by { margin-top: 0.5rem; font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; }
+      .x-quote__thumb { display: block; width: 100%; margin-top: 1rem; overflow: hidden; border-radius: 14px; border: 1px solid var(--x-border); background: var(--x-card); box-shadow: var(--x-shadow-soft); text-align: left; transition: box-shadow 0.3s; }
+      .x-quote__thumb:hover { box-shadow: var(--x-shadow-lift); }
+      .x-quote__thumb:focus-visible { outline: 2px solid var(--x-accent); outline-offset: 3px; }
+      .x-quote__thumb img { display: block; width: 100%; max-height: 340px; object-fit: contain; }
+      .x-quote__thumb span { display: block; padding: 0.5rem 0.75rem; border-top: 1px solid var(--x-border); font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--x-muted); }
+      .x-lightbox { max-width: min(92vw, 1080px); max-height: 92vh; padding: 0; border: 0; border-radius: 18px; background: var(--x-card); box-shadow: var(--x-shadow-lift); overflow: visible; }
+      .x-lightbox::backdrop { background: rgb(25 26 23 / 0.72); }
+      .x-lightbox img { display: block; max-width: 100%; max-height: 88vh; border-radius: 18px; }
+      .x-lightbox__close { position: absolute; top: 0.5rem; right: 0.5rem; min-width: 44px; min-height: 44px; padding: 0 1rem; border-radius: 999px; background: var(--x-ink) !important; color: var(--x-cream) !important; font-family: var(--x-mono); font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; }
+    </style>
+  </head>
+  <body>
+    <div class="page" id="top">
+      <main class="main">
+        <div class="x-site">
+          <header class="x-head" id="x-head">
+            <nav class="x-shell x-head__in" aria-label="Primary">
+              <a class="x-brand" href="#top">Maven</a>
+              <div class="x-navpill x-glass">
+                <a href="#about">About</a><a href="#metrics">Metrics</a><a href="#skills">Skills</a><a href="#work">Work</a><a href="#services">Services</a><a href="#journey">Journey</a><a href="#contact">Contact</a>
+              </div>
+              <div class="x-head__cta"><a href="#contact">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a></div>
+              <button class="x-menu-btn" type="button" id="x-menu-btn" aria-expanded="false" aria-controls="x-menu">Menu</button>
+            </nav>
+          </header>
+          <div class="x-menu" id="x-menu" aria-hidden="true">
+            <ul>
+              <li><a href="#about"><span>01</span>About</a></li>
+              <li><a href="#metrics"><span>02</span>Metrics</a></li>
+              <li><a href="#skills"><span>03</span>Skills</a></li>
+              <li><a href="#work"><span>04</span>Work</a></li>
+              <li><a href="#services"><span>05</span>Services</a></li>
+              <li><a href="#journey"><span>08</span>Journey</a></li>
+              <li><a href="#contact"><span>↗</span>Contact</a></li>
+            </ul>
+            <div><a class="x-pill-btn x-pill-btn--ink" href="#contact">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a></div>
+          </div>
+
+          <section class="x-hero x-grain" aria-label="Intro">
+            <div class="x-gridbg" aria-hidden="true"></div>
+            <div class="x-hero__copy">
+              <p class="x-hero__eyebrow">Web3 Community &amp; Growth Strategist · KOL Manager · Available for selected campaigns</p>
+              <h1>I turn communities into <em>momentum.</em></h1>
+              <p class="x-hero__sub">Where community gathers, volume follows.</p>
+              <div class="x-hero__btns">
+                <a class="x-pill-btn x-pill-btn--ink" href="#work">View my work <span aria-hidden="true">↓</span></a>
+                <a class="x-pill-btn x-pill-btn--line" href="#contact">Let's work together <span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <div class="x-stage">
+              <aside class="x-chip x-chip--l x-glass"><b>8,000+</b><span>Community members grown on one project</span></aside>
+              <aside class="x-chip x-chip--r x-glass"><b>80%+</b><span>Engagement lift in under 3 months</span></aside>
+              <div class="x-seal" aria-hidden="true">
+                <svg viewBox="0 0 108 108">
+                  <defs><path id="x-ring" d="M54,54 m-40,0 a40,40 0 1,1 80,0 a40,40 0 1,1 -80,0" /></defs>
+                  <circle cx="54" cy="54" r="52" fill="#ffffff" fill-opacity="0.7" stroke="currentColor" stroke-opacity="0.25" />
+                  <text font-family="Geist Mono, monospace" font-size="9.4" letter-spacing="2.6" fill="currentColor"><textPath href="#x-ring">COMMUNITY · GROWTH · KOLS · WEB3 · </textPath></text>
+                  <text x="54" y="62" text-anchor="middle" font-family="Instrument Serif, serif" font-style="italic" font-size="24" fill="currentColor">M</text>
+                </svg>
+              </div>
+              <figure class="x-portrait" tabindex="0" aria-label="Anime-style full-body illustration of Maven">
+                <img src="maven_cutout_hero.webp" alt="Anime-style full-body illustration of Maven" width="329" height="940" fetchpriority="high" />
+              </figure>
+              <p class="x-hero__facts"><span><strong>8,000+</strong> members grown on one project</span><span><strong>80%+</strong> engagement lift</span></p>
+              <p class="x-where"><span aria-hidden="true">✱</span>Working globally</p>
+            </div>
+          </section>
+          <section class="x-sec x-paper" id="about" data-nav="About">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">01</span><span class="x-label">About</span></div>
+              <div class="x-about x-body">
+                <div>
+                  <h2 class="x-display x-rv">Big numbers mean nothing if nobody <em>stays.</em></h2>
+                  <div class="x-prose x-rv">
+                    <p>Maven helps Web3 projects grow by turning attention into active, loyal communities.</p>
+                    <p>Since 2023 he has run communities, ambassador programs, contests and KOL pushes for tokens, payment apps and fintech rails, acting as the bridge between builders and their users.</p>
+                    <ol class="x-flow" aria-label="Process">
+                      <li>Attention</li><li>Community</li><li>Conversion</li><li>Retention</li>
+                    </ol>
+                  </div>
+                </div>
+                <div class="x-side x-rv">
+                  <div class="x-photo">
+                    <div class="x-photo__stripe" aria-hidden="true"></div>
+                    <div class="x-photo__back" aria-hidden="true"></div>
+                    <figure>
+                      <img src="maven_profile.jpg" alt="Maven's X profile picture" width="640" height="640" loading="lazy" />
+                      <figcaption>Maven</figcaption>
+                    </figure>
+                    <span class="x-float x-float--a">Web3 community</span>
+                    <span class="x-float x-float--b">KOL manager</span>
+                  </div>
+                  <dl class="x-card x-facts">
+                    <div><dt class="x-label">Name</dt><dd>Goodness John (Maven)</dd></div>
+                    <div><dt class="x-label">Industry</dt><dd>Web3 &amp; fintech</dd></div>
+                    <div><dt class="x-label">Focus</dt><dd>Community / Growth / KOLs</dd></div>
+                    <div><dt class="x-label">Platforms</dt><dd>X / Telegram / Discord</dd></div>
+                    <div><dt class="x-label">Base</dt><dd>Uyo, Nigeria (remote, global)</dd></div>
+                    <div><dt class="x-label">Status</dt><dd>Available for campaigns</dd></div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="x-sec x-dark x-metrics" id="metrics" data-nav="Metrics">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">02</span><span class="x-label">Metrics</span></div>
+              <div class="x-body">
+                <h2 class="x-display x-rv">A track record built on <em>community.</em></h2>
+                <div style="margin-top: 3.5rem">
+                  <p class="x-label x-label--accent">Highlights</p>
+                  <div class="x-mgrid">
+                    <div class="x-metric x-rv"><span class="x-label">01</span><div><p class="x-metric__fig">40 → 8,000</p><p class="x-metric__txt">Community members</p><p class="x-metric__src">DepeToken</p></div></div>
+                    <div class="x-metric x-rv"><span class="x-label">02</span><div><p class="x-metric__fig">80%+</p><p class="x-metric__txt">Engagement lift in under 3 months</p><p class="x-metric__src">BlueLink</p></div></div>
+                    <div class="x-metric x-rv"><span class="x-label">03</span><div><p class="x-metric__fig">20 → 192</p><p class="x-metric__txt">Telegram members in under a week</p><p class="x-metric__src">Early-stage launch · X grew 23 → 166 the same week</p></div></div>
+                    <div class="x-metric x-rv"><span class="x-label">04</span><div><p class="x-metric__fig">8+</p><p class="x-metric__txt">Web3 projects</p><p class="x-metric__src">Since 2023</p></div></div>
+                  </div>
+                </div>
+                <p class="x-note">Figures reflect Maven's community and campaign work across projects.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="x-sec" id="skills" data-nav="Skills">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">03</span><span class="x-label">Skills</span></div>
+              <div class="x-body">
+                <h2 class="x-display x-rv">What I actually <em>do.</em></h2>
+                <ul class="x-skills">
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">01</span><h3>Community Management</h3><p>Running Telegram, Discord and X communities day to day, with moderation, support and announcements that build trust.</p></div></li>
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">02</span><h3>KOL &amp; Creator Campaigns</h3><p>Sourcing, briefing and coordinating KOLs around one narrative that drives real users and volume.</p></div></li>
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">03</span><h3>Ambassador Programs</h3><p>Recruiting and running ambassadors who bring in traders, holders and merchants.</p></div></li>
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">04</span><h3>Contests &amp; Giveaways</h3><p>Invite contests, meme contests and Zealy sprints built for acquisition, not vanity engagement.</p></div></li>
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">05</span><h3>AMAs &amp; X Spaces</h3><p>Hosting and coordinating sessions that educate and convert.</p></div></li>
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">06</span><h3>Growth &amp; Launch Campaigns</h3><p>Coordinated pushes for launches, token campaigns and product moments.</p></div></li>
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">07</span><h3>Content, Design &amp; Clips</h3><p>Brand posts, explainers, motion GIFs, video editing and content clipping.</p></div></li>
+                  <li class="x-rv"><div class="x-card x-lift x-skill"><span class="x-label">08</span><h3>AI Workflow Automation</h3><p>Using AI tools to plan content, report on engagement and move faster.</p></div></li>
+                </ul>
+              </div>
+            </div>
+          </section>
+          <section class="x-sec x-grain" id="work" data-nav="Work">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">04</span><span class="x-label">Selected work</span></div>
+              <div class="x-body">
+                <div class="x-workhead x-rv">
+                  <h2 class="x-display">Selected <em>work</em></h2>
+                  <p>Nine entries<span>Tap a folder to open the case study</span></p>
+                </div>
+                <div class="x-rail">
+                  <div class="x-rail__in">
+                    <div class="x-folders" role="tablist" aria-label="Case studies">
+                      <button class="x-folder" type="button" role="tab" id="tab-depe" aria-controls="case-depe" aria-selected="true"><span class="x-folder__tab">DT</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true">DT</span><span>DepeToken<small>DeFi token</small></span></span></button>
+                      <button class="x-folder x-folder--warm" type="button" role="tab" id="tab-bluelink" aria-controls="case-bluelink" aria-selected="false" tabindex="-1"><span class="x-folder__tab">BL</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true">BL</span><span>BlueLink<small>Blockchain ecosystem</small></span></span></button>
+                      <button class="x-folder x-folder--deep" type="button" role="tab" id="tab-zelion" aria-controls="case-zelion" aria-selected="false" tabindex="-1"><span class="x-folder__tab">ZN</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true">ZN</span><span>Zelion Network<small>Web3 network</small></span></span></button>
+                      <button class="x-folder" type="button" role="tab" id="tab-billpay" aria-controls="case-billpay" aria-selected="false" tabindex="-1"><span class="x-folder__tab">BP</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true">BP</span><span>BillPayCoin<small>Blockchain payments</small></span></span></button>
+                      <button class="x-folder x-folder--warm" type="button" role="tab" id="tab-wallet11" aria-controls="case-wallet11" aria-selected="false" tabindex="-1"><span class="x-folder__tab">W11</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true"><img src="logo_GetWallet11.jpg" alt="" /></span><span>Wallet11<small>Crypto wallet</small></span></span></button>
+                      <button class="x-folder x-folder--deep" type="button" role="tab" id="tab-coinkove" aria-controls="case-coinkove" aria-selected="false" tabindex="-1"><span class="x-folder__tab">CK</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true"><img src="logo_CoinKove.jpg" alt="" /></span><span>CoinKove<small>P2P marketplace</small></span></span></button>
+                      <button class="x-folder" type="button" role="tab" id="tab-zimx" aria-controls="case-zimx" aria-selected="false" tabindex="-1"><span class="x-folder__tab">ZX</span><span class="x-folder__body"><span class="x-logos" aria-hidden="true"><span class="x-logo"><img src="logo_ZimXFinance.jpg" alt="" /></span><span class="x-logo"><img src="logo_askzira.jpg" alt="" /></span></span><span>ZimX &amp; ZiRA<small>Remittance + AI</small></span></span></button>
+                      <button class="x-folder x-folder--warm" type="button" role="tab" id="tab-liquyn" aria-controls="case-liquyn" aria-selected="false" tabindex="-1"><span class="x-folder__tab">LQ</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true"><img src="logo_liquynlabs.jpg" alt="" /></span><span>Liquyn<small>Web3 project</small></span></span></button>
+                      <button class="x-folder x-folder--deep" type="button" role="tab" id="tab-early" aria-controls="case-early" aria-selected="false" tabindex="-1"><span class="x-folder__tab">EL</span><span class="x-folder__body"><span class="x-logo" aria-hidden="true">EL</span><span>Early-stage launch<small>Launch week</small></span></span></button>
+                    </div>
+                    <div class="x-rail__bar" aria-hidden="true"></div>
+                  </div>
+                </div>
+
+                <article class="x-case" role="tabpanel" id="case-depe" aria-labelledby="tab-depe" tabindex="0">
+                  <p class="x-label">Dossier / 01 · DeFi token</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">DT</span><h3>DepeToken</h3></div>
+                  <p class="x-case__desc">Growing a DeFi token's community from a few dozen people to thousands.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Community Manager<small>Feb 2024 – Aug 2025</small></p>
+                      <ul class="x-dotlist"><li>Led community engagement and awareness</li><li>Ran AMAs and community events</li><li>Made announcements, guides and explainer visuals simplifying DeFi and tokenomics</li><li>Bridged team and community feedback</li></ul></div>
+                    <div class="x-box"><p class="x-label x-label--accent">Results</p>
+                      <dl class="x-res"><div><dt>Community members</dt><dd>40 → 8,000</dd></div><div><dt>Daily actives</dt><dd>Up across Telegram, Discord and X</dd></div></dl></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-bluelink" aria-labelledby="tab-bluelink" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 02 · Blockchain ecosystem</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">BL</span><h3>BlueLink Blockchain</h3></div>
+                  <p class="x-case__desc">Expanding and educating a blockchain ecosystem's community.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Ambassador &amp; Community Builder<small>Jan 2024 – present</small></p>
+                      <ul class="x-dotlist"><li>Led community expansion across Telegram and Discord</li><li>Ran outreach and education campaigns</li><li>Made infographics and guides</li><li>Acted as trusted team-community liaison</li></ul></div>
+                    <div class="x-box"><p class="x-label x-label--accent">Results</p>
+                      <dl class="x-res"><div><dt>Engagement</dt><dd>+80% in under 3 months</dd></div><div><dt>Users onboarded</dt><dd>Hundreds</dd></div></dl></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-zelion" aria-labelledby="tab-zelion" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 03 · Web3 network</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">ZN</span><h3>Zelion Network</h3></div>
+                  <p class="x-case__desc">Contests, sprints and ambassadors that kept a Web3 network's community active.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Community Manager<small>Jan 2025 – present</small></p>
+                      <ul class="x-dotlist"><li>Ran invite and meme contests with fair verification and reward distribution</li><li>Hosted Zealy sprints</li><li>Ran the ambassador program</li><li>Wrote structured announcements</li></ul></div>
+                    <div class="x-box"><p class="x-label x-label--accent">Results</p>
+                      <dl class="x-res"><div><dt>3 flagship campaigns</dt><dd>Invite Contest, Meme Contest, Ambassador Program</dd></div><div><dt>Activity</dt><dd>Measurable rise in community activity</dd></div></dl></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-billpay" aria-labelledby="tab-billpay" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 04 · Blockchain payments</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">BP</span><h3>BillPayCoin</h3></div>
+                  <p class="x-case__desc">Regional onboarding and gamified events for a blockchain payments project.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Community Manager<small>Sep 2023 – Jul 2024</small></p>
+                      <ul class="x-dotlist"><li>Ran regional onboarding campaigns</li><li>Ran Twitter campaigns</li><li>Structured the Discord</li><li>Ran gamified events, reward programs and AMAs</li></ul></div>
+                    <div class="x-box"><p class="x-label x-label--accent">Results</p>
+                      <dl class="x-res"><div><dt>Daily participation</dt><dd>Sustained growth</dd></div><div><dt>Retention</dt><dd>Higher, through gamified events</dd></div></dl></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-wallet11" aria-labelledby="tab-wallet11" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 05 · Crypto wallet</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">W11</span><h3>Wallet11</h3></div>
+                  <p class="x-case__desc">A crypto wallet linking digital assets with banking: EUR via SEPA, USD via ACH, instant USDT transfers.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Growth &amp; Community</p>
+                      <ul class="x-dotlist"><li>Brand X content</li><li>Campaign visuals</li><li>Telegram community growth</li></ul></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-coinkove" aria-labelledby="tab-coinkove" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 06 · P2P crypto marketplace</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">CK</span><h3>CoinKove</h3></div>
+                  <p class="x-case__desc">A global peer-to-peer crypto marketplace.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Marketing content</p>
+                      <ul class="x-dotlist"><li>Recreated big-brand X formats in CoinKove's voice to attract merchants and traders</li></ul></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-zimx" aria-labelledby="tab-zimx" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 07 · Remittance &amp; AI</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">ZX</span><h3>ZimX Finance &amp; ZiRA</h3></div>
+                  <p class="x-case__desc">UK–Zimbabwe remittance rails, and ZiRA, its AI assistant in English, Shona and Ndebele.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Brand content &amp; community</p>
+                      <ul class="x-dotlist"><li>Localised brand posts and campaigns for the diaspora audience</li></ul></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-liquyn" aria-labelledby="tab-liquyn" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 08 · Web3 project</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">LQ</span><h3>Liquyn</h3></div>
+                  <p class="x-case__desc">An upcoming role leading Liquyn's community.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Community Lead<small>From January 2027</small></p>
+                      <p class="x-label" style="margin-top: 1rem">What he will do</p>
+                      <ul class="x-dotlist"><li>Lead community building, education and growth</li></ul></div>
+                    <div class="x-box"><p class="x-label x-label--accent">Status</p>
+                      <dl class="x-res"><div><dt>Starts</dt><dd>Jan 2027</dd></div></dl></div>
+                  </div>
+                </article>
+
+                <article class="x-case" role="tabpanel" id="case-early" aria-labelledby="tab-early" tabindex="0" hidden>
+                  <p class="x-label">Dossier / 09 · Launch week</p>
+                  <div class="x-case__top"><span class="x-logo" aria-hidden="true">EL</span><h3>Early-stage launch</h3></div>
+                  <p class="x-case__desc">Taking a brand-new project from near zero to an active audience in one week.</p>
+                  <div class="x-case__grid">
+                    <div class="x-box"><p class="x-label">Role</p><p class="x-role">Community &amp; Growth</p></div>
+                    <div class="x-box"><p class="x-label x-label--accent">Results, in under one week</p>
+                      <dl class="x-res"><div><dt>X followers</dt><dd>23 → 166</dd></div><div><dt>Telegram members</dt><dd>20 → 192</dd></div></dl></div>
+                  </div>
+                </article>
+              </div>
+              <div class="x-box x-quote x-rv">
+                <p class="x-label x-quote__label">What founders say</p>
+                <blockquote>“The other dev is also happy about your activity.”</blockquote>
+                <p class="x-quote__by">OBS Founder (via Telegram)</p>
+                <button type="button" class="x-quote__thumb" id="x-quote-open" aria-haspopup="dialog" aria-label="View Telegram message from the OBS Founder larger">
+                  <img src="testimonial_obs.jpg" alt="Telegram chat with the OBS Founder" loading="lazy" />
+                  <span>Tap to enlarge</span>
+                </button>
+              </div>
+              <dialog class="x-lightbox" id="x-lightbox" aria-label="Telegram message from the OBS Founder">
+                <img src="testimonial_obs.jpg" alt="Telegram chat with the OBS Founder, full size" loading="lazy" />
+                <button type="button" class="x-lightbox__close" id="x-lightbox-close">Close</button>
+              </dialog>
+            </div>
+          </section>
+          <section class="x-sec x-grain x-grain--soft x-services" id="services" data-nav="Services">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">05</span><span class="x-label">Services</span></div>
+              <div class="x-body">
+                <h2 class="x-rv">Pick your <em class="x-it">push.</em></h2>
+                <div class="x-tickets">
+                  <div class="x-rv"><article class="x-ticket" style="--x-angle: -1.4deg"><span class="x-ticket__top" aria-hidden="true"></span>
+                    <div class="x-ticket__main"><p class="x-label">02</p><h3>KOL Campaign</h3><p class="x-rate">Rates on request</p><p class="x-desc">KOL sourcing, briefs, coordination and reporting.</p></div>
+                    <div class="x-ticket__stub"><a class="x-btn-secondary" href="mailto:goodnewsjohn41@gmail.com?subject=KOL%20Campaign">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a></div></article></div>
+                  <div class="x-rv"><article class="x-ticket x-ticket--bronze" style="--x-angle: 1.1deg"><span class="x-ticket__top" aria-hidden="true"></span>
+                    <div class="x-ticket__main"><p class="x-label">03</p><h3>Ambassador Program</h3><p class="x-rate">Rates on request</p><p class="x-desc">Design, recruitment and incentives.</p></div>
+                    <div class="x-ticket__stub"><a class="x-btn-secondary" href="mailto:goodnewsjohn41@gmail.com?subject=Ambassador%20Program">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a></div></article></div>
+                  <div class="x-rv"><article class="x-ticket x-ticket--deep" style="--x-angle: -0.8deg"><span class="x-ticket__top" aria-hidden="true"></span>
+                    <div class="x-ticket__main"><p class="x-label">04</p><h3>Contest / Giveaway</h3><p class="x-rate">Rates on request</p><p class="x-desc">Invite, meme and Zealy campaigns.</p></div>
+                    <div class="x-ticket__stub"><a class="x-btn-secondary" href="mailto:goodnewsjohn41@gmail.com?subject=Contest%20%2F%20Giveaway">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a></div></article></div>
+                  <div class="x-rv"><article class="x-ticket x-ticket--warm" style="--x-angle: 1.6deg"><span class="x-ticket__top" aria-hidden="true"></span>
+                    <div class="x-ticket__main"><p class="x-label">05</p><h3>AMA / X Space</h3><p class="x-rate">Rates on request</p><p class="x-desc">Hosting and coordination.</p></div>
+                    <div class="x-ticket__stub"><a class="x-btn-secondary" href="mailto:goodnewsjohn41@gmail.com?subject=AMA%20%2F%20X%20Space">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a></div></article></div>
+                </div>
+                <div class="x-packs">
+                  <div class="x-rv"><article class="x-card x-pack x-pack--mini">
+                    <div class="x-pack__row"><p class="x-label">01 · Community Management</p><span class="x-badge">Monthly</span></div>
+                    <p class="x-rate">Rates on request</p>
+                    <ul class="x-dotlist"><li>Daily Telegram, Discord and X management</li><li>Moderation</li><li>Announcements</li></ul>
+                    <a class="x-btn-secondary" href="mailto:goodnewsjohn41@gmail.com?subject=Community%20Management">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a>
+                  </article></div>
+                  <div class="x-rv"><article class="x-pack x-max">
+                    <div class="x-pack__row"><p class="x-label">06 · Launch Push</p><span class="x-badge">Launch week</span></div>
+                    <p class="x-rate">Rates on request</p>
+                    <ul class="x-dotlist"><li>KOL wave</li><li>AMA space</li><li>Contests</li><li>Content</li><li>Community activation</li></ul>
+                    <a class="x-btn-secondary" href="mailto:goodnewsjohn41@gmail.com?subject=Launch%20Push">Let's work <span class="x-arrow" aria-hidden="true">↗</span></a>
+                  </article></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="x-sec x-dark" id="framework" data-nav="Framework">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">06</span><span class="x-label">Framework</span></div>
+              <div class="x-body">
+                <h2 class="x-display x-rv">How I think about <em>growth.</em></h2>
+                <p class="x-sub">Four stages every campaign moves through.</p>
+                <div class="x-frame x-rv">
+                  <ol>
+                    <li><div class="x-frame__n"><span>01</span><span aria-hidden="true"></span></div><h3>Attention</h3><p>Give people a reason to look.</p></li>
+                    <li><div class="x-frame__n"><span>02</span><span aria-hidden="true"></span></div><h3>Community</h3><p>Bring them somewhere they want to stay.</p></li>
+                    <li><div class="x-frame__n"><span>03</span><span aria-hidden="true"></span></div><h3>Conversion</h3><p>Turn members into users, holders and traders.</p></li>
+                    <li><div class="x-frame__n"><span>04</span></div><h3>Retention</h3><p>Give them a reason to keep coming back.</p></li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="x-sec x-glow" id="aim" data-nav="Aim">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">07</span><span class="x-label">Aim</span></div>
+              <div class="x-aim x-body">
+                <h2 class="x-display x-rv">I don't want noise.<span>I want <em>momentum.</em></span></h2>
+                <div class="x-card x-goal x-rv">
+                  <p class="x-label">Five moves</p>
+                  <ul>
+                    <li>Find great products.</li>
+                    <li>Understand why people care.</li>
+                    <li>Build the community around it.</li>
+                    <li>Put it in front of the right voices.</li>
+                    <li>Turn attention into measurable growth.</li>
+                  </ul>
+                  <p class="x-goal__end">Good product + real community = <span class="x-accent">unstoppable.</span></p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="x-sec x-journey" id="journey" data-nav="Journey">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">08</span><span class="x-label">Journey</span></div>
+              <div class="x-body">
+                <h2 class="x-display x-rv">Where I've <em>been,</em> and where I'm going.</h2>
+                <ol class="x-tl">
+                  <li class="x-rv"><p class="x-tl__when"><span class="x-label">2023</span></p><p class="x-tl__what">Community Manager at BillPayCoin.</p></li>
+                  <li class="x-rv"><p class="x-tl__when"><span class="x-label">2024</span></p><p class="x-tl__what">Grew DepeToken from 40 to 8,000 members, and joined BlueLink as Ambassador &amp; Community Builder.</p></li>
+                  <li class="x-rv"><p class="x-tl__when"><span class="x-label">2025</span></p><p class="x-tl__what">Community Manager at Zelion Network, running contests, Zealy sprints and ambassadors.</p></li>
+                  <li class="x-rv is-now"><p class="x-tl__when"><span class="x-label">2026</span><span class="x-badge">Now</span></p><p class="x-tl__what">Growth and content work for Wallet11, CoinKove, ZimX Finance and ZiRA.</p></li>
+                  <li class="x-rv"><p class="x-tl__when"><span class="x-label">2027</span><span class="x-badge">Starts Jan 2027</span></p><p class="x-tl__what">Community Lead at Liquyn.</p></li>
+                </ol>
+              </div>
+            </div>
+          </section>
+
+          <section class="x-sec" id="currently" data-nav="Currently">
+            <div class="x-shell">
+              <div class="x-num-row x-rv"><span class="x-label x-label--accent">09</span><span class="x-label">Currently</span></div>
+              <div class="x-now x-body">
+                <h2 class="x-rv">What's on my <em>desk.</em></h2>
+                <dl class="x-rv">
+                  <div><dt class="x-label">Building</dt><dd>Communities for Web3 payments and fintech</dd></div>
+                  <div><dt class="x-label">Learning</dt><dd>AI workflow automation and growth analytics</dd></div>
+                  <div><dt class="x-label">Exploring</dt><dd>Stablecoins, payments and consumer Web3</dd></div>
+                  <div><dt class="x-label">Writing</dt><dd>Mostly on <a class="x-uline" href="https://x.com/Maven_Of_Web3" target="_blank" rel="noopener">X</a></dd></div>
+                </dl>
+              </div>
+            </div>
+          </section>
+
+          <section class="x-contact x-grain" id="contact" data-nav="Contact">
+            <div class="x-gridbg" aria-hidden="true"></div>
+            <div class="x-contact__glow x-glow" aria-hidden="true"></div>
+            <div class="x-contact__in">
+              <div class="x-rv">
+                <p class="x-label">Have something worth building a community around?</p>
+                <h2 class="x-display">Let's make<br />people <em>stay.</em></h2>
+              </div>
+              <div class="x-contact__row x-rv">
+                <a class="x-btn-primary" href="mailto:goodnewsjohn41@gmail.com">Work with me ↗</a>
+                <dl class="x-card x-links">
+                  <div><dt class="x-label">X</dt><dd><a class="x-uline" href="https://x.com/Maven_Of_Web3" target="_blank" rel="noopener">@Maven_Of_Web3</a><button class="x-copy" type="button" data-copy="https://x.com/Maven_Of_Web3" aria-label="Copy X link">Copy</button></dd></div>
+                  <div><dt class="x-label">Telegram</dt><dd><a class="x-uline" href="https://t.me/Web3_Maven1" target="_blank" rel="noopener">@Web3_Maven1</a><button class="x-copy" type="button" data-copy="https://t.me/Web3_Maven1" aria-label="Copy Telegram link">Copy</button></dd></div>
+                  <div><dt class="x-label">Email</dt><dd><a class="x-uline" href="mailto:goodnewsjohn41@gmail.com">goodnewsjohn41@gmail.com</a><button class="x-copy" type="button" data-copy="goodnewsjohn41@gmail.com" aria-label="Copy email address">Copy</button></dd></div>
+                </dl>
+              </div>
+            </div>
+            <div class="x-contact__in"><svg class="x-big" viewBox="0 0 760 156" aria-hidden="true" focusable="false"><text x="0" y="153" textLength="760" lengthAdjust="spacingAndGlyphs" font-family="Manrope, Geist, sans-serif" font-weight="600" font-size="206" fill="#e6e1d7">MAVEN</text></svg></div>
+          </section>
+
+          <footer class="x-foot x-dark">
+            <div class="x-foot__in">
+              <p>© 2026 Maven · Goodness John — Working globally</p>
+              <nav aria-label="Elsewhere">
+                <a class="x-uline" href="https://x.com/Maven_Of_Web3" target="_blank" rel="noopener">X @Maven_Of_Web3 ↗</a>
+                <a class="x-uline" href="https://t.me/Web3_Maven1" target="_blank" rel="noopener">Telegram @Web3_Maven1 ↗</a>
+              </nav>
+            </div>
+          </footer>
+        </div>
+      </main>
+    </div>
+    <script src="main.js"></script>
+    <script>
+      (function () {
+        var lb = document.getElementById("x-lightbox"), open = document.getElementById("x-quote-open");
+        if (!lb || !open) return;
+        open.addEventListener("click", function () { if (lb.showModal) lb.showModal(); else lb.setAttribute("open", ""); });
+        document.getElementById("x-lightbox-close").addEventListener("click", function () { lb.close ? lb.close() : lb.removeAttribute("open"); });
+        lb.addEventListener("click", function (e) { if (e.target === lb && lb.close) lb.close(); });
+        lb.addEventListener("close", function () { open.focus(); });
+      })();
+    </script>
+    <script>
+      (function () {
+        var doc = document, reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+        // Header: glass once scrolled.
+        var head = doc.getElementById("x-head");
+        function onScroll() { head.classList.toggle("is-scrolled", window.scrollY > 12); }
+        onScroll(); window.addEventListener("scroll", onScroll, { passive: true });
+
+        // Mobile menu.
+        var mbtn = doc.getElementById("x-menu-btn"), menu = doc.getElementById("x-menu");
+        function setMenu(open) {
+          menu.classList.toggle("is-open", open); menu.setAttribute("aria-hidden", open ? "false" : "true");
+          mbtn.setAttribute("aria-expanded", open ? "true" : "false"); mbtn.textContent = open ? "Close" : "Menu";
+        }
+        mbtn.addEventListener("click", function () { setMenu(!menu.classList.contains("is-open")); });
+        menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
+        doc.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
+
+        // Folders: one case study open at a time.
+        var tabs = [].slice.call(doc.querySelectorAll(".x-folder"));
+        function open(tab, focus) {
+          tabs.forEach(function (t) {
+            var on = t === tab;
+            t.setAttribute("aria-selected", on ? "true" : "false");
+            t.tabIndex = on ? 0 : -1;
+            doc.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+          });
+          if (focus) tab.focus();
+        }
+        tabs.forEach(function (t, i) {
+          t.addEventListener("click", function () {
+            open(t);
+            var panel = doc.getElementById(t.getAttribute("aria-controls"));
+            if (panel.getBoundingClientRect().top > window.innerHeight - 120) panel.scrollIntoView({ block: "start", behavior: reduce ? "auto" : "smooth" });
+          });
+          t.addEventListener("keydown", function (e) {
+            var n = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
+            if (n) { e.preventDefault(); open(tabs[(i + n + tabs.length) % tabs.length], true); }
+          });
+        });
+
+        // Copy to clipboard.
+        function fallback(text) {
+          var ta = doc.createElement("textarea");
+          ta.value = text; ta.setAttribute("readonly", ""); ta.style.position = "fixed"; ta.style.opacity = "0";
+          doc.body.appendChild(ta); ta.select();
+          try { doc.execCommand("copy"); } catch (e) {}
+          doc.body.removeChild(ta);
+        }
+        doc.querySelectorAll(".x-copy").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var text = b.getAttribute("data-copy");
+            var done = function () {
+              b.textContent = "Copied"; b.setAttribute("data-done", "");
+              setTimeout(function () { b.textContent = "Copy"; b.removeAttribute("data-done"); }, 1600);
+            };
+            if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, function () { fallback(text); done(); });
+            else { fallback(text); done(); }
+          });
+        });
+
+        if (!("IntersectionObserver" in window)) return;
+
+        // Nav: mark the section in view.
+        var links = [].slice.call(doc.querySelectorAll(".x-navpill a"));
+        var spy = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            links.forEach(function (a) { a.setAttribute("aria-current", a.getAttribute("href") === "#" + en.target.id ? "true" : "false"); });
+          });
+        }, { rootMargin: "-45% 0px -50% 0px" });
+        links.forEach(function (a) { var s = doc.querySelector(a.getAttribute("href")); if (s) spy.observe(s); });
+
+        // Reveal on scroll, staggered within each group.
+        if (reduce) return;
+        var items = [].slice.call(doc.querySelectorAll(".x-rv"));
+        doc.documentElement.classList.add("x-anim");
+        var rv = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (!en.isIntersecting) return;
+            var el = en.target, sibs = [].slice.call(el.parentNode.children).filter(function (c) { return c.classList.contains("x-rv"); });
+            var d = Math.min(sibs.indexOf(el), 6) * 60;
+            el.style.transitionDelay = d + "ms";
+            el.classList.add("is-in");
+            rv.unobserve(el);
+            setTimeout(function () { el.style.transitionDelay = ""; }, d + 900);
+          });
+        }, { rootMargin: "0px 0px -8% 0px", threshold: 0.01 });
+        items.forEach(function (el) { rv.observe(el); });
+      })();
+    </script>
+  </body>
+</html>
